@@ -272,10 +272,9 @@ BTNL_WHIMSICAL_MACHINE = {
 
 	fleet_names = {
 		random_names = {
-			"-1st Fleet" "Fleet XIV" "Fleet NaN" "Null Fleet" "Fleet OutOfMemoryError" 
-			"Fleet IndexOutOfBound" "Fleet Fifteen-Nine-Oh" "Fleet Random.nextInt" "Fleet fleet fleet" "Fleet $n" 
-			"Fleet Alpha" "Fleet 42" "Fleet 0xDEADBEEF" "Fleet Undefined" "Fleet PositiveInfinity" 
-			"Fleet 404 Not Found" "Fleet SyntaxError" "Fleet BrokenPipe" "Fle^C^C^C"
+			"-1st Fleet" "Fleet XIV" "Fleet NaN" "Fleet Null" "Fleet Random.nextInt" "Fleet $n" "Fleet 42" "Fleet 0xDEADBEEF" "Fleet Undefined" "Fleet PositiveInfinity" "Fleet 1337"
+			"FleetIndexOutOfBound" "OutOfMemoryError" "Fleet 404 Not Found" "SyntaxError" "BrokenPipe" "Fle^C^C^C"
+			"Alt F4" "Ctrl Alt Del" "Super L"
 		}
 		sequential_name = MACHINE2_MACHINEFLEET
 	}
