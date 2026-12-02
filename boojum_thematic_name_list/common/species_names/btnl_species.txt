@@ -111,22 +111,15 @@ NECROID = {
 	btnl_wyrm =  {
 		name = "Wyrm"
 		plural = "Wyrms"
-		home_planet = "Hostbearer"
+		home_planet = "Emergence"
 		home_system = "Skyfire"
-		name_list =  "BTNL_RUTHLESS_PREDATORS"
-	}
-	btnl_wyrm2 =  {
-		name = "Wyrm"
-		plural = "Wyrms"
-		home_planet = "Cradle"
-		home_system = "Clocklight"
 		name_list =  "BTNL_RUTHLESS_PREDATORS"
 	}
 	btnl_emergent =  {
 		name = "Emergent"
 		plural = "Emergents"
-		home_planet = "Emergence"
-		home_system = "Skypiercer"
+		home_planet = "Life-Bearer"
+		home_system = "Clocklight"
 		name_list =  "BTNL_RUTHLESS_PREDATORS"
 	}
 
