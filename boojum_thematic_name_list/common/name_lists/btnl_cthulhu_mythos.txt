@@ -1,0 +1,283 @@
+# Namelist inspired from the Cthulhu mythos
+
+BTNL_CTHULHU_MYTHOS = {
+	category = "Molluscoid"
+	randomized = no
+	should_name_home_system_planets = no
+
+    # Precious and semi-precious stones
+	ship_class_names = {
+		generic = {
+
+		}
+ 	}
+
+	ship_names = {
+	    # Monsters of the Cthulhu mythos
+
+		corvette = {
+		}
+
+		destroyer = {
+		}
+
+		cruiser = {
+		}
+
+		battleship = {
+		}
+
+		titan = {
+		}
+
+		colossus = {
+		}
+
+		juggernaut = {
+		}
+
+        # Chemical elements
+		science = {
+		}
+
+        # Virtues
+		colonizer = {
+		}
+
+		sponsored_colonizer = { # needed when there are no generic names, doesn't fall back on the normal colonizer list
+		}
+
+        # Non-precious stones
+		constructor = {
+		}
+
+        # Simple synonyms for transport
+		transport = {
+		}
+
+        # Similar scheme to ships
+		military_station_small = {
+		}
+
+		ion_cannon = {
+		}
+
+	}
+
+	fleet_names = {
+		random_names = {
+			"Strength conquers" "Alone we endure" "Trust none but kin" "Kill or perish"
+
+		}
+		sequential_name = NECROID1_FLEET
+	}
+
+	army_names = {
+
+		generic = {
+			sequential_name = NECROID1_PROCURERSREGIMENT
+		}
+
+		machine_defense = {
+			sequential_name = NECROID1_HOMEREGIMENT
+		}
+
+		machine_assault_1 = {
+			sequential_name = NECROID1_PROCURERSREGIMENT
+		}
+
+		machine_assault_2 = {
+			sequential_name = NECROID1_PROCURERSREGIMENT
+		}
+
+		machine_assault_3 = {
+			sequential_name = NECROID1_PROCURERSREGIMENT
+		}
+
+		defense_army = {
+			sequential_name = NECROID1_HOMEREGIMENT
+		}
+
+		assault_army = {
+			sequential_name = NECROID1_PROCURERSREGIMENT
+		}
+
+		slave_army = {
+			sequential_name = NECROID1_CAPTIVEREGIMENT
+		}
+
+		clone_army = {
+			sequential_name = NECROID1_DOPPELREGIMENT
+		}
+
+		perfected_clone_army = {
+			sequential_name = NECROID1_DOPPELREGIMENT
+		}
+
+		undead_army = {
+			sequential_name = NECROID1_DREADREGIMENT
+		}
+
+		robotic_army = {
+			sequential_name = NECROID1_AUTOMATAREGIMENT
+		}
+
+		robotic_defense_army = {
+			sequential_name = NECROID1_HOMEAUTOMATAREGIMENT
+		}
+
+		psionic_army = {
+			sequential_name = NECROID1_MENTALISTREGIMENT
+		}
+
+		xenomorph_army = {
+			sequential_name = NECROID1_EXOTICAREGIMENT
+		}
+
+		gene_warrior_army = {
+			sequential_name = NECROID1_CHEMIKERREGIMENT
+		}
+
+		occupation_army = {
+			sequential_name = NECROID1_FRONTIERREGIMENT
+		}
+
+		individual_machine_occupation_army = {
+			sequential_name = NECROID1_FRONTIERREGIMENT
+		}
+
+		robotic_occupation_army = {
+			sequential_name = NECROID1_FRONTIERAUTOMATAREGIMENT
+		}
+
+		primitive_army = {
+			sequential_name = NECROID1_PRIMITIVEREGIMENT
+		}
+
+		industrial_army = {
+			sequential_name = NECROID1_PROLETARIATREGIMENT
+		}
+
+		postatomic_army = {
+			sequential_name = NECROID1_CREPUSCULARREGIMENT
+		}
+
+		warpling_army = {
+			sequential_name = seq_warpling_army
+		}
+
+		abomination_army = {
+			sequential_name = seq_abomination_army
+		}
+
+		wilderness_pre_sapient_defence_army = {
+			sequential_name = seq_wilderness_pre_sapient_defence_army
+		}
+		
+		wilderness_pre_sapient_assault_army = {
+			sequential_name = seq_wilderness_pre_sapient_assault_army
+		}
+	}
+
+	### PLANETS
+
+	planet_names = {
+
+		generic = {
+			names = {
+			    "R'Lyeh" "Y'ha-nthlei" "Kadath" "Carcosa" "Leng" "Ulthar" "Arkham" "Dunwich" "Innsmouth" "Kingsport"
+			}
+		}
+
+		pc_desert = {
+			names = {
+
+			}
+		}
+
+		pc_tropical = {
+			names = {
+
+			}
+		}
+
+		pc_arid = {
+			names = {
+
+			}
+		}
+
+		pc_continental = {
+			names = {
+
+			}
+		}
+
+		pc_gaia = {
+			names = {
+
+			}
+		}
+
+		pc_ocean = {
+			names = {
+
+			}
+		}
+
+		pc_tundra = {
+			names = {
+
+			}
+		}
+
+		pc_arctic = {
+			names = {
+
+			}
+		}
+
+		pc_savannah = {
+			names = {
+			}
+		}
+
+		pc_alpine = {
+			names = {
+			}
+		}
+
+	}
+
+	### CHARACTERS
+
+	character_names = {
+
+		default = {
+			full_names = {
+				"Xoltec" "Ahuitz" "Tezcal" "Coatlix" "Itzqul" "Tlacoz" "Zanqui" "Yohuix" "Quauht" "Chimal"
+				"Tonati" "Ahuatz" "Mixcal" "Tezcalt" "Citlali" "Mazatl" "Tlahuiz" "Ocelotl" "Xochitl" "Hueyli"
+				"Cuauhtl" "Tetzcai" "Atlix" "Itzmal" "Chicon" "Tequix" "Coatlic" "Yopali" "Mazalco" "Zanatl"
+				"Tlazoh" "Ahucal" "Tequatl" "Xilohu" "Ollint" "Tonalp" "Mazatlix" "Xochil" "Quiauh" "Tetzal"
+				"Chicome" "Ahuizt" "Xayac" "Tlaliu" "Coatlhu" "Citlalx" "Mazaltl" "Tlahuil" "Xolotl" "Yopitz"
+				"Cuauhx" "Tezcat" "Atlach" "Itzpan" "Chicomt" "Tonatix" "Mazalco" "Xochilx" "Tlahux" "Ahuitz"
+				"Quiahtl" "Yohuixl" "Zanquit" "Coatlixl" "Tetzcai" "Xilohuix" "Ocelotlh" "Citlaliu" "Mazalqu" "Tlahuix"
+				"Xoltecu" "Ahuitzc" "Tezcaltl" "Coatlhuix" "Itzqulix" "Tlacozu" "Zanquix" "Yohuixc" "Quauhtlix" "Chimalu"
+				"Tonatilu" "Ahuatlu" "Mixcaltl" "Tezcalix" "Citlalix" "Mazatlu" "Tlahuic" "Ocelotlu" "Xochitlu" "Hueylic"
+				"Cuauhtlu" "Tetzcaiu" "Atlixc" "Itzmalu" "Chiconc" "Tequixu" "Coatlicu" "Yopalix" "Mazaltlu" "Zanatlu"
+				"Tlazohu" "Ahucalu" "Tequatlu" "Xilohuc" "Ollintu" "Tonalpu" "Mazatlixu" "Xochilu" "Quiauht" "Tetzalu"
+				"Xoyotl" "Huitzil" "Tlalxil" "Ocelox" "Xochilp" "Ahuitl" "Mazatlq" "Tezcax" "Coatlq" "Cuauhxil"
+				"Tonatl" "Tetzalx" "Xilohp" "Citlalq" "Quiahux" "Chicoml" "Tlazotl" "Mazatlqil" "Ahucalx" "Yohuixp"
+				"Tlacuix" "Ollinax" "Xochitlq" "Coatlup" "Tequixl" "Hueylicx" "Mazaltp" "Tlahuixq" "Xolteqp" "Itzmalq"
+				"Chiconx" "Tonalpux" "Ahuitlx" "Zanquip" "Xayacq" "Tlaliup" "Cuauhtq" "Tezcatlq" "Atlup" "Itzpanq"
+				"Xilohuqu" "Ocelotlp" "Citlaliq" "Mazalqup" "Tlahuixl" "Xoltecq" "Ahuitzp" "Tezcaltq" "Coatlhuqp" "Itzqulp"
+				"Tlacozq" "Zanqulp" "Yohuixq" "Quauhtlp" "Chimaluq" "Tonatip" "Ahuatzq" "Mixcalp" "Tezcaltu" "Citlalip"
+				"Mazatlq" "Tlahuizp" "Ocelotluq" "Xochilp" "Hueyliq" "Cuauhtlp" "Tetzcaiq" "Atlixp" "Itzmalq" "Chiconlp"
+				"Tequixq" "Coatlicp" "Yopaliq" "Mazalcop" "Zanatlp" "Tlazohq" "Ahucalp" "Tequatlq" "Xilohup" "Ollintq"
+				"Tonalpq" "Mazatlixp" "Xochilq" "Quiauhtp" "Tetzalq" "Chicomep" "Ahuiztq" "Xayacp" "Tlaliuq" "Coatlhuqp"
+				"Citlalxp" "Mazaltlq" "Tlahuilp" "Xolotlp" "Yopitzq" "Cuauhxp" "Tezcatq" "Atlachp" "Itzpanq" "Chicomtp"
+				"Tonatixq" "Mazalcop" "Xochilxp" "Tlahuxq" "Ahuitzp" "Quiahtlq" "Yohuixlp" "Zanquitq" "Coatlixlp" "Tetzcaiq"
+			}
+		}
+	}
+}
