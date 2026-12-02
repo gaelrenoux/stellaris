@@ -1,5 +1,4 @@
-# Let's call them the Unbounded.
-# The Unbounded are tankborn species, with a rich interior life: they are artists, researchers, philosophers, forming a vibrant and creative society.
+# The Unbounded are a tankborn species, with a rich interior life: they are artists, researchers, philosophers, forming a vibrant and creative society.
 # They don't deplore their tankborn situation anymore than humans deplore not being fishes, and they don't consider themselves deprived of anything. They have no particular desire to walk, touch, or inhabit physical spaces.
 # Their world is one of ideas, sensations, artistic expression and intellectual discovery.
 
@@ -73,6 +72,7 @@
 
 BTNL_TANKBOUND_THINKERS = {
 	category = "Necroid"
+	randomized = no
 	should_name_home_system_planets = no
 
 	ship_class_names = {

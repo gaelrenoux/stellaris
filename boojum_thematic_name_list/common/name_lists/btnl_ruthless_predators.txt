@@ -11,6 +11,7 @@
 
 BTNL_RUTHLESS_PREDATORS = {
 	category = "Necroid"
+	randomized = no
 	should_name_home_system_planets = no
 
     # Precious and semi-precious stones
