@@ -1,0 +1,332 @@
+# This is a Megacorp-oriented name-list, with the typical BS you could expect from your huge corporation trying to look slick or dynamic.
+# The government is actually a merger or an association of multiple mega-corps, and characters use their corporation of origin as their family names.
+# (Have fun getting the references in the family names)
+# First names are very visibly French, for funsies.
+
+BTNL_SLICK_CORPORATION = {
+	category = "Humanoid"
+	randomized = no
+	should_name_home_system_planets = no
+
+
+
+    ### SHIPS ###
+
+	ship_class_names = {
+		generic = {
+            "Project Excellence" "Project Integrity" "Project Commitment" "Project Synergy" "Project Leverage" "Project Momentum" "Project Distribution" "Project Procurement" "Project Value" "Project Diligence" "Project Strategy" "Project Invested"
+		}
+ 	}
+
+	ship_names = {
+        # If generic and class-specific names are present: 50/50 chance to use a generic or a class-specific name
+        generic = {
+        }
+
+		corvette = {
+            "Excellence" "Integrity" "Commitment" "Synergy" "Leverage"
+            "Momentum" "Distribution" "Procurement" "Value" "Diligence"
+            "Strategy" "Invested" "Prominence" "Prosperity" "Paramount"
+		}
+
+		destroyer = {
+            "Excellence" "Integrity" "Commitment" "Synergy" "Leverage"
+            "Momentum" "Distribution" "Procurement" "Value" "Diligence"
+            "Strategy" "Invested" "Prominence" "Prosperity" "Paramount"
+		}
+
+		cruiser = {
+            "Excellence" "Integrity" "Commitment" "Synergy" "Leverage"
+            "Momentum" "Distribution" "Procurement" "Value" "Diligence"
+            "Strategy" "Invested" "Prominence" "Prosperity" "Paramount"
+		}
+
+		battleship = {
+            "Excellence" "Integrity" "Commitment" "Synergy" "Leverage"
+            "Momentum" "Distribution" "Procurement" "Value" "Diligence"
+            "Strategy" "Invested" "Prominence" "Prosperity" "Paramount"
+		}
+
+		titan = {
+            "Excellence" "Integrity" "Commitment" "Synergy" "Leverage"
+            "Momentum" "Distribution" "Procurement" "Value" "Diligence"
+            "Strategy" "Invested" "Prominence" "Prosperity" "Paramount"
+		}
+
+		colossus = {
+		    "Definitive Solution" "Final Proposition" "Deal-Closer"
+		}
+
+		juggernaut = {
+		    "Mobile Asset Maintenance" "Remote Production Unit"
+		}
+
+		science = {
+		    "Opportunity" "Discovery" "Expansion" "Challenge" "Serendipity"
+		    "Initiative" "Ambition" "Endeavour" "Survey" "Auditor"
+		}
+
+		colonizer = {
+		    "Expansion Plan"
+		}
+
+		sponsored_colonizer = { # doesn't fall back on the normal colonizer list
+		    "Expansion Plan"
+		}
+
+		constructor = {
+		    "Process" "Logistics" "Methodology" "Means" "Builder"
+		}
+
+		transport = {
+		    "Deliverables"
+		}
+
+		military_station_small = {
+            "Excellence" "Integrity" "Commitment" "Synergy" "Leverage"
+            "Momentum" "Distribution" "Procurement" "Value" "Diligence"
+            "Strategy" "Invested" "Prominence" "Prosperity" "Paramount"
+		}
+
+		ion_cannon = {
+            "Excellence" "Integrity" "Commitment" "Synergy" "Leverage"
+            "Momentum" "Distribution" "Procurement" "Value" "Diligence"
+            "Strategy" "Invested" "Prominence" "Prosperity" "Paramount"
+		}
+
+	}
+
+	fleet_names = {
+		random_names = {
+			"No I in Team" "Stronger Together" "Trust in your Manager" "Proper Channels" "Shared Success"
+			"Aim for the Sky" "Results Matter" "Delivering Excellence" "Due Process" "Terms and Conditions Applies"
+			"Forward Momentum" "Market Leaders" "We Care" "Customer Oriented" "Foster Collaboration"
+		}
+		sequential_name = BTNL_SC_FLEET
+	}
+
+
+
+    ### ARMIES ###
+
+	army_names = {
+        generic = {
+            sequential_name = BTNL_SC_ARMY_ASSAULT
+        }
+        assault_army = {
+            # Often the same as generic
+            sequential_name = BTNL_SC_ARMY_ASSAULT
+        }
+        defense_army = {
+            sequential_name = BTNL_SC_ARMY_DEFENSE
+        }
+        occupation_army = {
+            sequential_name = BTNL_SC_ARMY_OCCUPATION
+        }
+        individual_machine_occupation_army = {
+            # Always the same as occupation_army
+            sequential_name = BTNL_SC_ARMY_OCCUPATION
+        }
+        robotic_army = {
+            sequential_name = BTNL_SC_ARMY_ROBOTIC_GENERIC
+        }
+        robotic_defense_army = {
+            sequential_name = BTNL_SC_ARMY_ROBOTIC_DEFENSE
+        }
+        robotic_occupation_army = {
+            sequential_name = BTNL_SC_ARMY_ROBOTIC_OCCUPATION
+        }
+        slave_army = {
+            sequential_name = BTNL_SC_ARMY_SLAVE
+        }
+        clone_army = {
+            sequential_name = BTNL_SC_ARMY_CLONE
+        }
+        perfected_clone_army = {
+            # Always the same as clone_army
+            sequential_name = BTNL_SC_ARMY_CLONE
+        }
+        undead_army = {
+            sequential_name = BTNL_SC_ARMY_UNDEAD
+        }
+        psionic_army = {
+            sequential_name = BTNL_SC_ARMY_PSIONIC
+        }
+        xenomorph_army = {
+            sequential_name = BTNL_SC_ARMY_XENOMORPH
+        }
+        gene_warrior_army = {
+            sequential_name = BTNL_SC_ARMY_GENE_WARRIOR
+        }
+        primitive_army = {
+            sequential_name = BTNL_SC_ARMY_PRIMITIVE
+        }
+        industrial_army = {
+            sequential_name = BTNL_SC_ARMY_INDUSTRIAL
+        }
+        postatomic_army = {
+            sequential_name = BTNL_SC_ARMY_POSTATOMIC
+        }
+        machine_defense = {
+            # Always the same as defense_army
+            sequential_name = BTNL_SC_ARMY_DEFENSE
+        }
+        machine_assault_1 = {
+            # Always the same as assault_army
+            sequential_name = BTNL_SC_ARMY_ASSAULT
+        }
+        machine_assault_2 = {
+            # Always the same as assault_army
+            sequential_name = BTNL_SC_ARMY_ASSAULT
+        }
+        machine_assault_3 = {
+            # Always the same as assault_army
+            sequential_name = BTNL_SC_ARMY_ASSAULT
+        }
+
+        # Starting from here, all armies are always the same
+        warpling_army = {
+            sequential_name = seq_warpling_army
+        }
+        ember_legion = {
+            sequential_name = seq_ember_legion
+        }
+        lm_imbued_army = {
+            sequential_name = seq_lm_imbued_army
+        }
+        abomination_army = {
+            sequential_name = seq_abomination_army
+        }
+        wilderness_pre_sapient_defence_army = {
+            sequential_name = seq_wilderness_pre_sapient_defence_army
+        }
+        wilderness_pre_sapient_assault_army = {
+            sequential_name = seq_wilderness_pre_sapient_assault_army
+        }
+	}
+
+
+
+	### PLANETS
+
+	planet_names = {
+
+		generic = {
+			names = {
+			    "Strategic Acquisition #14" "Development Site A" "Expansion Zone Prime" "Asset 5337" "Strategic Reserve #2"
+			    "Investment Alpha" "Registered Asset 187" "Estate Kappa" "Territorial Asset #9" "Proprietary Territory 42"
+			    "Project Keystone" "Future Horizon" "Prosperity Ascendant" "Pinnacle Venture" "Operation New Dawn"
+			    "Meridian Property" "Sovereign Holding" "Growth Prospect" "Frontier Initiative" "Project Elysium"
+			    "Opulence Endeavour" "Bright Future" "New Zenith" "Paradigm" "Excellence Foundation"
+			    "Continuity Initiative" "New Growth" "Prominence" "Perfect Colony" "Meridian Growth"
+			}
+		}
+
+		pc_desert = {
+			names = {
+                "Portfolio Gold"
+			}
+		}
+
+		pc_tropical = {
+			names = {
+                "Portfolio Emerald"
+			}
+		}
+
+		pc_arid = {
+			names = {
+                "Portfolio Platinum"
+			}
+		}
+
+		pc_continental = {
+			names = {
+                "Portfolio Opal"
+			}
+		}
+
+		pc_gaia = {
+			names = {
+                "Portfolio Diamond"
+			}
+		}
+
+		pc_ocean = {
+			names = {
+                "Portfolio Sapphire"
+			}
+		}
+
+		pc_tundra = {
+			names = {
+                "Portfolio Steel"
+			}
+		}
+
+		pc_arctic = {
+			names = {
+                "Portfolio Silver"
+			}
+		}
+
+		pc_savannah = {
+			names = {
+			    "Portfolio Ruby"
+			}
+		}
+
+		pc_alpine = {
+			names = {
+                "Portfolio Iron"
+			}
+		}
+
+	}
+
+
+
+	### CHARACTERS
+
+	character_names = {
+        # Always contains a single first-level entry called default
+		default = {
+
+			first_names_male = {
+				"Jean," "Pierre," "François," "Louis," "Gabriel," "Jules," "Henri," "Émile," "Antoine," "Lucien,",
+				"Marcel," "Théo," "Raphaël," "Hugo," "Baptiste," "Gaspard," "Léon," "Armand," "Étienne," "Mathias,",
+				"Maxime," "Rémi," "Clément," "Adrien," "Bastien," "Augustin," "Félix," "Amaury," "Gérard," "Alain,",
+				"Philippe," "Bernard," "Yves," "Gilles," "Laurent," "Olivier," "Romain," "Tristan," "Sébastien," "Florian,",
+				"Thibault," "Côme," "Anatole," "Marius," "Eugène,"  "Isidore," "Valentin," "Noé," "Maël," "Sacha,"
+				"Jean-Pierre," "Jean-Claude," "Jean-Luc," "Jean-Marc," "Jean-Louis," "Pierre-Emmanuel," "Paul-Émile," "Marc-Antoine," "François-Xavier," "Charles-Henri,"
+
+			}
+
+			first_names_female = {
+			    "Madeleine," "Marguerite," "Geneviève," "Françoise," "Colette," "Simone," "Monique," "Charlotte," "Yvonne," "Suzanne,"
+			    "Bernadette," "Hélène," "Élisabeth," "Catherine," "Caroline," "Sylvie," "Nathalie," "Véronique," "Isabelle," "Valérie,"
+			    "Delphine," "Céline," "Amandine," "Élodie," "Manon," "Camille," "Chloé," "Léa," "Inès," "Marion,"
+			    "Louise," "Jeanne," "Alice," "Adèle," "Juliette," "Pauline," "Lucie," "Margot," "Victoire," "Capucine,"
+			    "Agathe," "Constance," "Victoire," "Anaïs," "Maëlle," "Océane," "Clémence," "Anne," "Roxane," "Béatrice,"
+				"Marie-Claire," "Marie-France," "Marie-Christine," "Marie-Claude," "Marie-Jeanne," "Anne-Sophie," "Anne-Laure," "Anne-Charlotte," "Lou-Anne," "Marie-Caroline,"
+			}
+
+			second_names = {
+			    "Yatinu-Leywand"
+			    "Tryell Corp"
+			    "Omni Products"
+			    "DeGen Technologies"
+			    "Dybercyne Systems"
+			    "Toylens Inc"
+			    "Akarasa Industries"
+			    "Parasol Corporation"
+			    "Shinra Company"
+			    "Deaser-Prukk"
+			    "Azure Star"
+			    "DadCorp"
+			    "White Valley"
+			    "Interspace Kinetics"
+			}
+		}
+	}
+}

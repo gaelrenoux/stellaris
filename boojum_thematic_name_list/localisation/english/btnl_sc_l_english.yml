@@ -1,0 +1,21 @@
+﻿l_english:
+
+ BTNL_SC_FLEET: "$ORD$ Strategic Division"
+
+ BTNL_SC_ARMY_GENERIC: "$ORD$ Acquisition Division"
+ BTNL_SC_ARMY_ASSAULT: "$ORD$ Acquisition Division"
+ BTNL_SC_ARMY_DEFENSE: "$ORD$ Maintenance Division"
+ BTNL_SC_ARMY_OCCUPATION: "$ORD$ Compliance Division"
+ BTNL_SC_ARMY_ROBOTIC_GENERIC: "$ORD$ Automated Acquisition Division"
+ BTNL_SC_ARMY_ROBOTIC_DEFENSE: "$ORD$ Automated Maintenance Division"
+ BTNL_SC_ARMY_ROBOTIC_OCCUPATION: "$ORD$ Automated Compliance Division"
+ BTNL_SC_ARMY_SLAVE: "$ORD$ Interns Division"
+ BTNL_SC_ARMY_UNDEAD: "$ORD$ Forensic Solutions Division"
+ BTNL_SC_ARMY_CLONE: "$ORD$ Duplication Solutions Division"
+ BTNL_SC_ARMY_PSIONIC: "$ORD$ Mindwarp Solutions Division"
+ BTNL_SC_ARMY_XENOMORPH: "$ORD$ Extreme Solutions Division"
+ BTNL_SC_ARMY_GENE_WARRIOR: "$ORD$ Advanced Solutions Division"
+ BTNL_SC_ARMY_PRIMITIVE: "$ORD$ Division"
+ BTNL_SC_ARMY_INDUSTRIAL: "$ORD$ Division"
+ BTNL_SC_ARMY_POSTATOMIC: "$ORD$ Division"
+  
